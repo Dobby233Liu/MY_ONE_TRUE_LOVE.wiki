@@ -2,9 +2,9 @@
 
 Original: [[there]]()
 
-Hi, I'm Dobby2\[SHUFFLE\]LUI3333333333333
+Hi, I'm Dobby2\[SHUFFLE\]LUI3333333333333 today we are gnooaaaaaaaa 2222222 explain ALEZZ and ALZRUUUUUUU
 
-in background: The Gonermaster? The microphone is unusable.
+in the background: Gonermaster? The microphone is unusable.
 
 Gonermaster: OH, THE MICROPHONE IS BROKEN. NVM.
 
