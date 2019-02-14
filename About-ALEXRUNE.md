@@ -1,6 +1,6 @@
 # ALEXRUNE: A lazy mod of ALEX for Deltarune Ch.1 Demo
 
-Original: [[there]]()
+ALEX: [[there]]()
 
 Hi, I'm Dobby2\[SHUFFLE\]LUI3333333333333 today we are gnooaaaaaaaa 2222222 explain ALEZZ and ALZRUUUUUUU
 
